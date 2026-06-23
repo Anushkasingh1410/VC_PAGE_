@@ -1,0 +1,151 @@
+<div class="overlay"></div>
+
+<div class="container">
+
+    <div class="header">
+        <h1>🎤 PlanetSpark Course Details</h1>
+        <p>Empowering Young Speakers & Future Leaders</p>
+    </div>
+
+    <div class="card">
+
+        <table>
+            <tr>
+                <td>Child Name</td>
+                <td><input type="text" placeholder="Enter Child Name"></td>
+            </tr>
+
+            <tr>
+                <td>Grade</td>
+                <td><input type="text" placeholder="Enter Grade"></td>
+            </tr>
+        </table>
+
+        <div class="grid">
+
+            <div class="field">
+                <label>No. of Learn Classes</label>
+                <input type="number">
+            </div>
+
+            <div class="field">
+                <label>No. of Practice Classes</label>
+                <input type="number">
+            </div>
+
+            <div class="field">
+                <label>No. of Performance Hours</label>
+                <input type="number">
+            </div>
+
+            <div class="field">
+                <label>Tenure</label>
+                <input type="text" placeholder="Example: 12 Months">
+            </div>
+
+            <div class="field">
+                <label>Total Course Fees (₹)</label>
+                <input type="number" id="totalFees">
+            </div>
+
+            <div class="field">
+                <label>Coupon Code</label>
+                <input type="text">
+            </div>
+
+        </div>
+
+        <div class="discount-section">
+
+            <label>Discount Percentage (%)</label>
+
+            <input
+                type="number"
+                id="discount"
+                placeholder="20 or 30"
+            >
+
+            <button onclick="calculateDiscount()">
+                Calculate Discounted Fees
+            </button>
+
+        </div>
+
+        <div id="discountBox" class="result-box">
+
+            <h2>Discount Summary</h2>
+
+            <p>Total Fees: ₹ <span id="originalFee"></span></p>
+
+            <p>Discount: <span id="discountValue"></span>%</p>
+
+            <h3>
+                Final Fees: ₹
+                <span id="finalFee"></span>
+            </h3>
+
+            <button onclick="showPayment()">
+                Proceed To Payment Method
+            </button>
+
+        </div>
+
+        <div id="paymentSection" class="payment-section">
+
+            <h2>Select Payment Method</h2>
+
+            <div class="payment-buttons">
+
+                <button onclick="showOneTime()">
+                    One Time
+                </button>
+
+                <button onclick="showEMI()">
+                    No Cost EMI
+                </button>
+
+            </div>
+
+            <div id="oneTimeBox" class="payment-card">
+
+                <h3>One Time Payment</h3>
+
+                <h2>
+                    ₹ <span id="oneTimeAmount"></span>
+                </h2>
+
+            </div>
+
+            <div id="emiBox" class="payment-card">
+
+                <h3>No Cost EMI</h3>
+
+                <input
+                    type="number"
+                    id="regFee"
+                    placeholder="Registration Fees"
+                >
+
+                <select id="months">
+
+                    <option value="3">3 Months</option>
+                    <option value="6">6 Months</option>
+                    <option value="9">9 Months</option>
+                    <option value="12">12 Months</option>
+                    <option value="18">18 Months</option>
+
+                </select>
+
+                <button onclick="calculateEMI()">
+                    Calculate EMI
+                </button>
+
+                <div id="emiResult"></div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
